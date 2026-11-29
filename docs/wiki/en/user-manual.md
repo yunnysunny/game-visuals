@@ -93,12 +93,14 @@ When **Browse layout** is set to one of A–D, opening a root folder that contai
 - **Categories:** press ↑ to move to the category bar, then use ← → to switch between All / Arcade / Console / Handheld / Computer. The platform cards below are filtered right away. Categories without platforms are not shown.
 - **Platform cards:** sorted by number of games, most first.
 
-| Key (keyboard / remote) | Action |
-|---|---|
-| ← → | Switch platform; on the category bar, switch category |
-| ↑ ↓ | Move between the platform cards and the category bar |
-| `Enter` / OK | Open the platform in the selected browse layout |
-| `Backspace`, `Esc` / Back | Close the platform screen. Pressing Back in a game list returns here with the same platform selected |
+| Key (keyboard / remote) | Gamepad (Xbox layout) | Action |
+|---|---|---|
+| ← → | D-pad or left stick ← → | Switch platform; on the category bar, switch category |
+| ↑ ↓ | D-pad or left stick ↑ ↓ | Move between the platform cards and the category bar |
+| `Enter` / OK | A | Open the platform in the selected browse layout |
+| `Backspace`, `Esc` / Back | B | Close the platform screen. Pressing Back in a game list returns here with the same platform selected |
+
+See [Custom browse layouts](#custom-browse-layouts) for notes on gamepad buttons.
 
 - Platform names and logos are detected the same way as in the Kodi default list: name the folders after the EmulationStation platform folders.
 - Only folders that contain ROMs are shown as platforms; artwork, BIOS, PC port and hidden folders are skipped.
@@ -108,12 +110,18 @@ When **Browse layout** is set to one of A–D, opening a root folder that contai
 
 When **Browse layout** is set to one of A–D, opening a game folder from the add-on's start page shows that full-screen layout. All four layouts work the same way:
 
-| Key (keyboard / remote) | Action |
-|---|---|
-| Arrow keys | Select a game or folder |
-| `Enter` / OK | Open a folder or play a game |
-| `I` / Info, `C` / Menu | Open [Game details](#game-details) |
-| `Backspace`, `Esc` / Back | Go up one folder; close the layout at the top level |
+| Key (keyboard / remote) | Gamepad (Xbox layout) | Action |
+|---|---|---|
+| Arrow keys | D-pad or left stick | Select a game or folder |
+| `Enter` / OK | A | Open a folder or play a game |
+| `I` / Info, `C` / Menu | X, or hold A for about half a second | Open [Game details](#game-details) |
+| `Backspace`, `Esc` / Back | B | Go up one folder; close the layout at the top level |
+
+The gamepad column lists the buttons in Kodi's default keymap:
+
+- Kodi identifies gamepad buttons by position. On a PlayStation controller A, B and X are ✕, ○ and □; on a Switch-style controller they are the bottom, right and left face buttons.
+- Start opens Kodi's player controls on these screens, not the game details screen.
+- If the buttons do not match, check the controller's button mapping as described in [How to Add Game Controller in Kodi](how-add-joystick.md).
 
 When a game with a trailer stays selected for about 1.5 seconds, its trailer plays in the layout's video area. It stops when you move to another game, open the details screen or start a game.
 
