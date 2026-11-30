@@ -19,7 +19,7 @@ Game Visuals（游戏画廊）是一个 Kodi 视频插件。它读取 ROM 目录
 
 ## 准备工作
 
-1. **Kodi 19 或更高版本**。插件依赖 Kodi 自带的 RetroPlayer 运行游戏。
+1. **Kodi 20 或更高版本**。这是插件依赖要求的最低版本，已在 Windows 版 Kodi 21.2 上测试。插件依赖 Kodi 自带的 RetroPlayer 运行游戏。
 2. **游戏模拟器核心**。第一次启动某个平台的游戏时，Kodi 会提示选择并安装对应的模拟器核心（`game.libretro.*`），按提示安装即可，详见[启动游戏与模拟器](#启动游戏与模拟器)。
 3. **gamelist.xml**。插件本身不会搜刮游戏信息，需要先在电脑上用 Skraper 等工具生成 `gamelist.xml` 和图片、视频素材，再放进 ROM 目录。具体步骤见[使用 gamelist.xml](gamelist-usage.md)。
 4. **手柄**（可选）。手柄的按键映射见 [Kodi 中如何添加游戏手柄](how-add-joystick.md)。

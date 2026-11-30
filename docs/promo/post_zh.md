@@ -50,7 +50,7 @@
 
 - 插件**不带刮削功能**。封面、简介、片花需要先在电脑上用 [Skraper](https://www.skraper.net/) 之类的工具生成，再连同 `gamelist.xml` 一起放进 ROM 目录，[这里有图文步骤](https://github.com/yunnysunny/game-visuals/blob/main/docs/wiki/zh/gamelist-usage.md)。
 - 游戏靠 Kodi 自带的 RetroPlayer 运行，能玩哪些平台、流畅度如何，取决于 Kodi 提供的模拟器核心和你的设备性能。
-- 需要 Kodi 19 或更高版本。我自己主要在 Windows 版 Kodi 21 上使用和测试。
+- 需要 Kodi 20 或更高版本。我在 Windows 版 Kodi 21.2 上测试过。
 
 ## 安装
 

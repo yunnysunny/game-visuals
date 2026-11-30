@@ -51,7 +51,7 @@ The new version also adds a separate game details screen. Hold the A button on a
 
 - The add-on has **no built-in scraper**. Covers, descriptions and trailers have to be generated on a PC first with a tool such as [Skraper](https://www.skraper.net/), then copied into the ROM folder together with `gamelist.xml`. [Here is a step-by-step guide with screenshots](https://github.com/yunnysunny/game-visuals/blob/main/docs/wiki/en/gamelist-usage.md).
 - Games run in Kodi's built-in RetroPlayer, so which platforms you can play and how smoothly they run depend on the emulator cores Kodi provides and on your device's performance.
-- Kodi 19 or later is required. I mainly use and test it on Kodi 21 for Windows.
+- Requires Kodi 20 or later. Tested on Kodi 21.2 for Windows.
 
 ## Installation
 

@@ -19,7 +19,7 @@ The screenshots in this manual were taken on Kodi 21 for Windows with the defaul
 
 ## Before you start
 
-1. **Kodi 19 or later.** Games run in Kodi's built-in RetroPlayer.
+1. **Kodi 20 or later.** This is the minimum required by the add-on. Tested on Kodi 21.2 for Windows. Games run in Kodi's built-in RetroPlayer.
 2. **Emulator cores.** The first time you launch a game for a platform, Kodi asks you to pick and install an emulator core (`game.libretro.*`). See [Launching games and emulators](#launching-games-and-emulators).
 3. **gamelist.xml.** The add-on does not scrape game information itself. Generate `gamelist.xml` together with the image and video files using a tool such as Skraper, then put them in your ROM folders. See [Using gamelist.xml](gamelist-usage.md).
 4. **A game controller** (optional). See [How to Add Game Controller in Kodi](how-add-joystick.md).

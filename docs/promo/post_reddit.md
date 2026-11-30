@@ -59,7 +59,7 @@ Press X or hold A on a gamepad (`I` or `C` on a keyboard) to see cover, year, ge
 
 - No built-in scraper. Generate `gamelist.xml` and the media on a PC with a tool such as Skraper, then copy them next to your ROMs. [Guide](https://github.com/yunnysunny/game-visuals/blob/main/docs/wiki/en/gamelist-usage.md).
 - Games run in RetroPlayer, so platform support and performance depend on the cores Kodi offers and on your device.
-- Needs Kodi 19 or later. I mostly test on Kodi 21 for Windows.
+- Requires Kodi 20 or later. Tested on Kodi 21.2 for Windows.
 
 **Install**
 
