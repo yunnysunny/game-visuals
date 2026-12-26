@@ -1,3 +1,8 @@
+## v0.9.2
+### Fix
+1. The platform screen finds screenshots and preview videos through `gamelist.xml` when they are not in the `images` / `videos` folders.
+2. Platforms without screenshots or videos show only the platform logo instead of a placeholder sentence.
+
 ## v0.9.1
 ### Fix
 1. Resize the layout A add-on screenshot to 1280x720 to pass kodi-addon-checker.
