@@ -2,6 +2,7 @@ import os
 import random
 import threading
 import time
+import xml.etree.ElementTree as ET
 
 import xbmc
 import xbmcaddon
@@ -34,12 +35,60 @@ def list_media(directory, exts):
         return []
 
 
+def read_gamelist_media(path):
+    """从平台的 gamelist.xml 里取截图和视频路径，用于素材不在 images / videos 目录里的情况。
+
+    不逐个文件检查是否存在（几千个游戏时在 U 盘上很慢），而是把用到的目录各列一次再比对文件名。
+    """
+    xml_file = os.path.join(path, "gamelist.xml")
+    if not os.path.isfile(xml_file):
+        return [], []
+    found = {"image": [], "thumbnail": [], "video": []}
+    try:
+        for _, el in ET.iterparse(xml_file):
+            if el.tag in found:
+                value = (el.text or "").strip()
+                if value:
+                    found[el.tag].append(os.path.normpath(os.path.join(path, os.path.expanduser(value))))
+            elif el.tag == "game":
+                el.clear()
+    except (ET.ParseError, OSError) as e:
+        # 解析到一半出错时，已经读到的路径照常使用
+        log(f"Error reading {xml_file}: {e}", xbmc.LOGWARNING)
+    listings = {}
+
+    def existing(paths, exts):
+        result = []
+        for p in paths:
+            if not p.lower().endswith(exts):
+                continue
+            folder = os.path.dirname(p)
+            if folder not in listings:
+                try:
+                    listings[folder] = {os.path.normcase(f) for f in os.listdir(folder)}
+                except OSError:
+                    listings[folder] = set()
+            if os.path.normcase(os.path.basename(p)) in listings[folder]:
+                result.append(p)
+        return result
+
+    # <image> 一般是截图，<thumbnail> 是封面；没有截图时才用封面
+    images = existing(found["image"], IMAGE_EXTS) or existing(found["thumbnail"], IMAGE_EXTS)
+    return images, existing(found["video"], VIDEO_EXTS)
+
+
 def read_media(path):
-    """读取平台的截图和视频目录，U 盘上较慢，所以第一次停在这个平台上时才读"""
+    """读取平台的截图和视频，U 盘上较慢，所以第一次停在这个平台上时才读"""
     images_dir = os.path.join(path, "images")
+    images = list_media(images_dir, IMAGE_EXTS)
     # 有的 gamelist 把预览视频也放在 images 目录里（xxx-video.mp4）
-    return (list_media(images_dir, IMAGE_EXTS),
-            list_media(os.path.join(path, "videos"), VIDEO_EXTS) or list_media(images_dir, VIDEO_EXTS))
+    videos = list_media(os.path.join(path, "videos"), VIDEO_EXTS) or list_media(images_dir, VIDEO_EXTS)
+    if not images or not videos:
+        # 素材放在别的目录时（如 media/screenshots），按 gamelist.xml 里登记的路径找
+        listed_images, listed_videos = read_gamelist_media(path)
+        images = images or listed_images
+        videos = videos or listed_videos
+    return images, videos
 
 
 def pick_screenshot(images):

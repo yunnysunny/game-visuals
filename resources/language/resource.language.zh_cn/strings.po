@@ -202,10 +202,6 @@ msgctxt "#30348"
 msgid "OK: open platform    ← →: switch    ↑: categories"
 msgstr "确认：进入平台    ← →：切换    ↑：分类"
 
-msgctxt "#30349"
-msgid "Screenshots and preview videos of this platform's games"
-msgstr "平台内随机游戏的截图 / 预览视频"
-
 msgctxt "#30350"
 msgid "No game platforms found in this folder"
 msgstr "这个目录下没有找到游戏平台"
