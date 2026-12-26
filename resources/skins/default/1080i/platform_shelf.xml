@@ -157,23 +157,14 @@
                     <height>495</height>
                     <texture colordiffuse="40FFFFFF">scanlines.png</texture>
                 </control>
+                <!-- 没有截图和视频时只显示暗色的平台 logo，不加说明文字 -->
                 <control type="image">
                     <left>260</left>
-                    <top>150</top>
+                    <top>177</top>
                     <width>360</width>
                     <height>140</height>
                     <aspectratio>keep</aspectratio>
                     <texture colordiffuse="2EFFFFFF">$INFO[Container(50).ListItem.Art(thumb)]</texture>
-                </control>
-                <control type="label">
-                    <top>310</top>
-                    <width>880</width>
-                    <height>40</height>
-                    <font>font10</font>
-                    <align>center</align>
-                    <aligny>center</aligny>
-                    <textcolor>FF7D8491</textcolor>
-                    <label>$ADDON[plugin.video.game-visuals 30349]</label>
                 </control>
             </control>
             <control type="image">

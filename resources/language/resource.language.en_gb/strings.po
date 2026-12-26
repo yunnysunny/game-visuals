@@ -202,10 +202,6 @@ msgctxt "#30348"
 msgid "OK: open platform    ← →: switch    ↑: categories"
 msgstr "OK: open platform    ← →: switch    ↑: categories"
 
-msgctxt "#30349"
-msgid "Screenshots and preview videos of this platform's games"
-msgstr "Screenshots and preview videos of this platform's games"
-
 msgctxt "#30350"
 msgid "No game platforms found in this folder"
 msgstr "No game platforms found in this folder"
